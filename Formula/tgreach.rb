@@ -5,23 +5,23 @@ class Tgreach < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/kevin-burns/tgreach/releases/download/v0.1.0/tgreach-darwin-arm64"
-      sha256 "7a710dd8a983de0294528093041ea8847bec0b63b4019a11124ae6379e0ea8d3"
+      url "https://github.com/kevin-burns/tgreach/releases/download/v0.1.1/tgreach-darwin-arm64"
+      sha256 "f930f8e801569e5f2556952e36c34dfd47bcc4f31304fa236aae421dc17e948b"
     end
     on_intel do
-      url "https://github.com/kevin-burns/tgreach/releases/download/v0.1.0/tgreach-darwin-amd64"
-      sha256 "c8582c0e8f620c1f8244d73ca913d1c4e8a59bf75025de5023d8a6ac1380f0a4"
+      url "https://github.com/kevin-burns/tgreach/releases/download/v0.1.1/tgreach-darwin-amd64"
+      sha256 "d77369d97bc01e51d59cec85338bed58c55c5e590542e640b5a1a884d94cfa3c"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/kevin-burns/tgreach/releases/download/v0.1.0/tgreach-linux-arm64"
-      sha256 "afc16eb815b059c31fac8862e2e685682d247d58f3bef39eabf5248ad01a19c7"
+      url "https://github.com/kevin-burns/tgreach/releases/download/v0.1.1/tgreach-linux-arm64"
+      sha256 "5611d2a0b09ebe319b758ed0249af036dbe57fcd6b9e1a0accf8cd2485c485ea"
     end
     on_intel do
-      url "https://github.com/kevin-burns/tgreach/releases/download/v0.1.0/tgreach-linux-amd64"
-      sha256 "472a08405b91a163ecccf7c1df050dd1dba5b6c788c879fd5a5abeeaca59153a"
+      url "https://github.com/kevin-burns/tgreach/releases/download/v0.1.1/tgreach-linux-amd64"
+      sha256 "3f8f5b3c65770c9378204c796fea438add81c6286f13814d5ad4e3412081e041"
     end
   end
 
