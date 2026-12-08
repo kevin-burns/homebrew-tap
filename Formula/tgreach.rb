@@ -1,7 +1,6 @@
 class Tgreach < Formula
   desc "What a Terragrunt change reaches, and which units it can prove are unaffected"
   homepage "https://github.com/kevin-burns/tgreach"
-  version "0.1.0"
   license "Apache-2.0"
 
   on_macos do
