@@ -1,24 +1,24 @@
-# Written from the GoReleaser cask template; sha256 values from checksums.txt of the c7search v0.3.0 release.
+# Written from the GoReleaser cask template; sha256 values from checksums.txt of the c7search v0.5.0 release.
 cask "c7search" do
-  version "0.3.0"
+  version "0.5.0"
 
   on_macos do
     on_arm do
-      sha256 "65cba381c9804f5dcb31dac57c4007ccdfce7ed7ba52b34f02bcd37e8b0ebd7c"
+      sha256 "845bf4d3abaa6d2e5acac8e29ac65ddd873a034b8ea933028c2a31c8a2823df5"
       url "https://github.com/kevin-burns/c7search/releases/download/v#{version}/c7search-darwin-arm64.tar.gz"
     end
     on_intel do
-      sha256 "3b031e5aacbfd0ecebfb5f2ba05ef19743f85d5e842529161106b86966d4c0e2"
+      sha256 "08f74a7023b81ee958baad1a40e3b87675d97a8a38c9e72d86c8d07c0da09248"
       url "https://github.com/kevin-burns/c7search/releases/download/v#{version}/c7search-darwin-amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "aa68e19cdea5fad646eba04f258c2af71c257c76cd5dca82760e2c4704b70972"
+      sha256 "33607b461347ba10be340e54c59a56689890f5adf0cde40c74461016abaccbcb"
       url "https://github.com/kevin-burns/c7search/releases/download/v#{version}/c7search-linux-arm64.tar.gz"
     end
     on_intel do
-      sha256 "cdcd169d99d81c846669a65319fac511f165e228082ecc8ea48165286804dc41"
+      sha256 "ca6c8f7e3712886f7ecbee98f8603389e5369681bee184a6cdeb972d98afaf1d"
       url "https://github.com/kevin-burns/c7search/releases/download/v#{version}/c7search-linux-amd64.tar.gz"
     end
   end
