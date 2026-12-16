@@ -1,25 +1,25 @@
-# Written from the GoReleaser cask template; sha256 values from checksums.txt of the staxdocs v0.1.0 release.
+# Written from the GoReleaser cask template; sha256 values from checksums.txt of the staxdocs v0.1.1 release.
 cask "staxdocs" do
-  version "0.1.0"
+  version "0.1.1"
 
   on_macos do
     on_arm do
-      sha256 "04dbfcb4553581f1a074913cd352de3dd89dd86500b9e68394f8fa1ff4e53fbc"
-      url "https://github.com/kevin-burns/staxdocs/releases/download/v0.1.0/staxdocs_#{version}_darwin_arm64.tar.gz"
+      sha256 "50e58b82b1da033538927dec04c00146a02a7140923b9ee994495b02838e329f"
+      url "https://github.com/kevin-burns/staxdocs/releases/download/v#{version}/staxdocs_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "eba338a1e0d9fc920c8bcecbc76b7a96203c82591944ad951fe4e7ca15bcd7e9"
-      url "https://github.com/kevin-burns/staxdocs/releases/download/v0.1.0/staxdocs_#{version}_darwin_amd64.tar.gz"
+      sha256 "39aba3537ae980b890ff0b2eacc2aa2d955e5dbbbeaab85829103de3e9138f1e"
+      url "https://github.com/kevin-burns/staxdocs/releases/download/v#{version}/staxdocs_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "2a5bf93a1136335f25da7b34ed2074b3366d0d2821134e863c82c56cf7b69cbc"
-      url "https://github.com/kevin-burns/staxdocs/releases/download/v0.1.0/staxdocs_#{version}_linux_arm64.tar.gz"
+      sha256 "6c4782d9facf9ff5740a9b8f4dbae98fa2518f6a0fb78f064057d4cde1f8117b"
+      url "https://github.com/kevin-burns/staxdocs/releases/download/v#{version}/staxdocs_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "5f0806fdecf1f24401d6c7b749bf1f4b8ea3ef894fe914181e0db95e64aaf7a2"
-      url "https://github.com/kevin-burns/staxdocs/releases/download/v0.1.0/staxdocs_#{version}_linux_amd64.tar.gz"
+      sha256 "bcf16b01d24cf27007a49ce63127474446d39a9b16a7bfd2cbddc5bc9b8e2787"
+      url "https://github.com/kevin-burns/staxdocs/releases/download/v#{version}/staxdocs_#{version}_linux_amd64.tar.gz"
     end
   end
 
