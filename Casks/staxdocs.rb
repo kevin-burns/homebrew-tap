@@ -33,15 +33,5 @@ cask "staxdocs" do
 
   binary "staxdocs"
 
-  postflight_steps do
-    on_macos do
-      run "/usr/bin/xattr",
-          args:           ["-d", "com.apple.quarantine", "staxdocs"],
-          chdir:          ".",
-          writable_paths: ["staxdocs"],
-          must_succeed:   false
-    end
-  end
-
   zap :not_required
 end
